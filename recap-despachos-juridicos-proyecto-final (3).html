@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f4f3f1">
+<title>Recap | Despachos jurídicos en internet</title>
+<style>
+:root{--bg:#f4f3f1;--card:#fff;--tx:#2a2830;--mut:#6b6872;--c:#7b2d3b;--p:#a8854a;--bd:#e3dfdb;color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--c);outline-offset:3px}
+nav{position:sticky;top:0;z-index:5;display:flex;gap:6px 18px;flex-wrap:wrap;justify-content:center;padding:12px 16px;background:#f4f3f1ee;backdrop-filter:blur(8px);border-bottom:1px solid var(--bd)}
+nav a{text-decoration:none;color:var(--mut);font-size:.9rem}nav a:hover{color:var(--c)}
+main{max-width:1000px;margin:auto;padding:0 20px 40px}
+.hero{padding:72px 0 28px;text-align:center}
+h1{font-size:clamp(2rem,6vw,3.3rem);line-height:1.1;margin:0 0 .4em;color:var(--c)}
+.hero p{color:var(--mut);max-width:640px;margin:0 auto 22px}
+.btn{display:inline-block;padding:10px 20px;border-radius:10px;text-decoration:none;font-weight:600;border:1px solid var(--c);color:var(--c);transition:.2s}
+.btn:hover,.btn.f{background:var(--c);color:#fff}.btn.f:hover{background:#5f2230}
+.nums{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+.nums div{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:10px 24px;color:var(--mut);font-size:.9rem}
+.nums b{display:block;font-size:1.6rem;color:var(--c)}
+h2{font-size:1.55rem;margin:56px 0 6px;border-left:3px solid var(--p);padding-left:12px}
+.sub{color:var(--mut);margin:0 0 18px;max-width:700px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;overflow:hidden;transition:.25s}
+.card:hover{border-color:var(--p);box-shadow:0 8px 24px #3c28281a}
+.th{height:140px;display:flex;align-items:flex-end;padding:14px;font-weight:800;font-size:1.35rem;color:#3a2a30;background-size:cover;background-position:center}
+.bd{padding:18px}.bd p{margin:.2em 0 .8em;color:var(--mut)}
+.bd h3{margin:0 0 6px;font-size:1.05rem;color:var(--c)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 14px}
+.tags span{font-size:.76rem;padding:3px 10px;border-radius:99px;border:1px solid var(--p);color:#80612c}
+details{margin:0 0 14px;color:var(--mut);font-size:.92rem}summary{cursor:pointer;color:var(--c);font-weight:600}
+details ul,.bd ul{margin:8px 0 0;padding-left:18px;color:var(--mut)}
+.tw{overflow-x:auto;border:1px solid var(--bd);border-radius:12px}
+table{border-collapse:collapse;width:100%;min-width:560px;background:var(--card)}
+th,td{padding:10px 14px;text-align:left;border-bottom:1px solid var(--bd);font-size:.92rem;vertical-align:top}
+th{color:var(--c)}tr:last-child td{border:0}td:first-child{color:var(--mut)}
+td.s,th.s{text-align:center}.y{color:#3f7a5d;font-weight:700}.n{color:#b3aea8}.q{color:#9a7a3a;font-weight:700}
+.note{border-left:3px solid var(--p);background:var(--card);padding:12px 16px;border-radius:0 10px 10px 0;color:var(--mut);font-size:.9rem;margin-top:22px}
+.warn{border-left-color:#c9a45e}
+footer{text-align:center;color:var(--mut);padding:28px 20px;border-top:1px solid var(--bd);font-size:.88rem}footer b{color:var(--c)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<nav aria-label="Secciones">
+<a href="#proyectos">Proyectos</a><a href="#objetivo">Objetivo</a><a href="#areas">Áreas</a><a href="#ux">Análisis UX</a><a href="#conclusiones">Conclusiones</a>
+</nav>
+<main>
+<section class="hero">
+<h1>Despachos jurídicos en internet</h1>
+<p>Recapitulación del proyecto final: tres sitios web creados para que un despacho se dé a conocer, muestre sus servicios y facilite el contacto con sus abogados.</p>
+<a class="btn f" href="#proyectos">Ver proyectos</a>
+<div class="nums"><div><b>3</b>sitios</div><div><b>5</b>materias cubiertas</div><div><b>1</b>objetivo en común</div></div>
+</section>
+
+<h2 id="proyectos">Proyectos</h2>
+<p class="sub">Cada sitio atiende a su propio despacho. Abre cada uno y compáralos con lo que sigue.</p>
+<div class="grid" id="grid"></div>
+
+<h2 id="objetivo">Objetivo en común</h2>
+<div class="card"><div class="bd"><p style="margin:0">Que las personas puedan <b>conocer el despacho</b>, <b>identificar los servicios</b> que ofrece y <b>encontrar cómo comunicarse</b> con sus abogados. Además, modernizar la forma en que un despacho jurídico presenta sus servicios, aprovechando la tecnología para llegar a más personas y facilitar el acceso a su información.</p></div></div>
+
+<h2 id="areas">Cobertura de materias</h2>
+<p class="sub">Entre los tres sitios se cubren cinco materias; penal está en los tres, familiar y mercantil en dos, y laboral y administrativo solo en EFR&amp;A.</p>
+<div class="tw"><table id="tAreas"></table></div>
+
+<h2 id="ux">Análisis UX</h2>
+<p class="sub">Revisión breve de cómo vive el sitio una persona que busca un abogado.</p>
+<div class="grid" id="ux-grid"></div>
+<div class="note warn"><b>Para corregir antes de publicar</b><ul id="fix"></ul></div>
+
+<h2 id="conclusiones">Conclusiones</h2>
+<div class="grid" id="conc"></div>
+<p class="note">Los tres sitios son prototipos con clientela simulada. Dominium Legal aclara que su despacho y sus integrantes son ficticios, y su información no sustituye una consulta jurídica.</p>
+</main>
+<footer>Hecho por <b>@LeperezU</b> · Recap del proyecto final</footer>
+
+<script>
+// Para agregar una captura real: img:"capturas/dominium.png"
+const P=[
+{n:"Dominium Legal",g:"linear-gradient(135deg,#e3e9f2,#b8c6dc)",img:"",l:"https://papuspros.github.io/despacho-juridico/",
+d:"Despacho de Coacalco de Berriozábal. Busca que cualquier persona entienda qué hace, resuelva dudas básicas y pueda contactarlo.",
+t:["Civil","Mercantil","Penal","Equipo","FAQ","Artículos","PDF","Asistente"],
+x:["Fundado en 2023, con 4 abogadas patronas","Artículos: arrendamiento, pagaré y citación del Ministerio Público","Checklist y glosario jurídico descargables","Formulario de contacto y atención de lunes a sábado"]},
+{n:"EYRA Legal",g:"linear-gradient(135deg,#ecdcdf,#d9c49a)",img:"",l:"https://towii-1.github.io/Despacho/nosotros.html",
+d:"Espacio en internet para que conozcan el despacho, identifiquen sus servicios y se comuniquen con sus abogados, con una imagen profesional, seria y confiable.",
+t:["Familiar","Penal","Mercantil","4 colaboradores","Vino y dorado","Varias páginas"],
+x:["Cuatro páginas: inicio, nosotros, servicios y colaboradores","Tres áreas con cuatro servicios cada una: familiar, penal y mercantil","Equipo de 4 colaboradores por especialidad, con foto y descripción","Cifras de trayectoria: más de 2 años, 90% de resoluciones favorables y más de 50 dictámenes","Identidad visual en vino y dorado, tal como lo pidió el cliente"]},
+{n:"EFR&amp;A Abogados",g:"linear-gradient(135deg,#dcebe8,#a9c9c4)",img:"",l:"https://cozy-pudding-7183b9.netlify.app/",
+d:"Despacho de Coacalco de Berriozábal en derecho penal, laboral y administrativo. Una sola pantalla con desplazamiento y contacto directo.",
+t:["Penal","Laboral","Administrativo","Carruseles","Video","WhatsApp","Mapa"],
+x:["Menú por anclas con encabezado fijo","Carrusel de galería y de equipo (4 abogados)","Recorrido en video por las instalaciones","Cursor de balanza, título de pestaña animado y movimiento reducido respetado"]}];
+const A=[["Civil y familiar","✓","✓","—"],["Mercantil","✓","✓","—"],["Penal","✓","✓","✓"],["Laboral","—","—","✓"],["Administrativo","—","—","✓"]];
+const U=[["Mensaje inicial","Dominium abre con “Respuestas sencillas para decidir mejor” y dos botones claros. EFR&amp;A dice en una frase qué hace y en qué materias. EYRA apuesta por una imagen institucional y el servicio queda menos explícito en esa primera pantalla."],
+["Navegación","Dominium y EFR&amp;A usan menú por anclas (7 y 6 secciones). En EFR&amp;A cada área enlaza a su lista de servicios. EYRA reparte el contenido en cuatro páginas (inicio, nosotros, servicios y colaboradores) y en Servicios usa anclas por rama. Con tanto contenido, un menú corto evita perderse."],
+["Contacto","Dominium ofrece formulario, teléfono y correo. EFR&amp;A da WhatsApp, llamada, correo y mapa en un clic, pero sin formulario. En EYRA cada área termina con un botón “Solicitar asesoría” que lleva a su sección de contacto."],
+["Confianza","Equipo con foto y especialidad (los tres), instalaciones y recorrido en video (EFR&amp;A), misión y valores (Dominium y EYRA) y cifras de trayectoria (EYRA). Ambos avisan sobre confidencialidad de la información."],
+["Accesibilidad y adaptación","Los tres declaran vista adaptable a celular. EFR&amp;A respeta la preferencia de movimiento reducido. Falta medir contraste y navegación con teclado."]];
+const X=["EYRA: en Servicios dice “cuatro ramas” pero muestra tres, y la numeración salta de 01 a 03 (la mercantil aparece como 04).","EYRA: las cifras de trayectoria (90% de resoluciones favorables, 50+ dictámenes) y la cédula deben ser verificables antes de publicar.","Dominium: el enlace de teléfono de una abogada trae dígitos de más (se muestra 56 7438 4950, pero el enlace marca 56 7438 4950 68).","EFR&amp;A: no tiene formulario funcional; el propio sitio indica que no recibe ni almacena consultas.","Dominium y EFR&amp;A se declaran prototipo: validar datos y canales de contacto antes de publicar.","Los tres: correr Lighthouse y registrar rendimiento, accesibilidad, buenas prácticas y SEO."];
+const C=[["Cumplen el objetivo","Los tres sitios presentan al despacho, sus servicios y una forma de contacto, que era la meta."],["Se complementan","Juntos cubren civil, mercantil, penal, laboral y administrativo."],["Cada uno apuesta por algo distinto","Dominium orienta con FAQ y artículos, EYRA proyecta imagen institucional y EFR&amp;A genera confianza con fotos, video y contacto directo."],["Falta cerrar detalles","Formulario funcional, datos validados y métricas de calidad antes de salir a producción."],["Lo aprendido","Trabajar con una clientela simulada obliga a pasar de la idea al sitio publicado: requisitos, diseño, código y revisión."]];
+const $=i=>document.getElementById(i);
+const m=v=>`<td class="s ${v=="✓"?"y":v=="?"?"q":"n"}">${v}</td>`;
+const tb=(h,rows)=>`<tr><th>${h}</th><th class="s">Dominium</th><th class="s">EYRA</th><th class="s">EFR&amp;A</th></tr>`+rows.map(r=>`<tr><td>${r[0]}</td>${r.slice(1).map(m).join("")}</tr>`).join("");
+$("grid").innerHTML=P.map(p=>`<article class="card"><div class="th" style="background-image:${p.img?`url(${p.img}),`:""}${p.g}">${p.n}</div><div class="bd"><p>${p.d}</p><div class="tags">${p.t.map(t=>`<span>${t}</span>`).join("")}</div><details><summary>Qué incluye</summary><ul>${p.x.map(i=>`<li>${i}</li>`).join("")}</ul></details><a class="btn" href="${p.l}" target="_blank" rel="noopener">Ver sitio</a></div></article>`).join("");
+$("tAreas").innerHTML=tb("Materia",A);
+$("ux-grid").innerHTML=U.map(u=>`<article class="card"><div class="bd"><h3>${u[0]}</h3><p style="margin:0">${u[1]}</p></div></article>`).join("");
+$("fix").innerHTML=X.map(x=>`<li>${x}</li>`).join("");
+$("conc").innerHTML=C.map(c=>`<article class="card"><div class="bd"><h3>${c[0]}</h3><p style="margin:0">${c[1]}</p></div></article>`).join("");
+</script>
+</body>
+</html>
